@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Frontend and local service data
+.env.*
+!.env.example
+node_modules/
+.pnpm-store/
+.vercel/
+*.tsbuildinfo
+minio-data/
+.minio.sys/
+postgres-data/
